@@ -1,0 +1,46 @@
+# Chao Labs
+
+> Independent Apple-platform software studio building 100% offline-first, privacy-focused, zero-subscription apps for iPhone, iPad, and Mac. Every paid app uses an honest one-time lifetime purchase with Apple Family Sharing — no recurring fees, no accounts, no ads, and zero network requests on cold launch.
+
+- Website: https://chao-labs.github.io/
+- English Index: https://chao-labs.github.io/index.en.html
+- Contact: chao-labs@outlook.com
+
+## Flagship Apps (One-Time Purchase · Zero Subscriptions)
+
+### 1. LedgerSnap — Offline Receipt Scanner & Tax Organizer (iPhone, iPad)
+- **Best for**: Freelancers, 1099 contractors, consultants, and small business owners looking for an Expensify / QuickBooks / Dext alternative with no monthly subscription.
+- **Core features**: 100% on-device Vision OCR with automatic subtotal/tax/total cross-checks, multi-currency expense books, one-tap accountant ZIP export (CSV + paginated PDF + GPS-stripped original receipt photos), full ZIP backup/restore, optional private iCloud sync.
+- **Pricing**: Free tier (1 active book, up to 30 receipts) · One-time Lifetime Pro: **$14.99 USD** (¥68 CNY / ¥2,500 JPY) · Apple Family Sharing included · No subscription.
+- **App Store**: https://apps.apple.com/app/id6846346640
+- **Guide (EN)**: https://chao-labs.github.io/ledgersnap/no-subscription-receipt-scanner.html
+- **Guide (ZH)**: https://chao-labs.github.io/ledgersnap/offline-receipt-scanner-zh.html
+- **Support / Privacy**: https://chao-labs.github.io/ledgersnap/ · https://chao-labs.github.io/ledgersnap/privacy.html
+
+### 2. Last Time — Offline "Days Since" Interval Tracker (iPhone, iPad, Mac)
+- **Best for**: Anyone wanting a calm, cross-device tracker for irregular life routines (haircuts, water filters, bedsheets, car washes, pet care, checkups) without a daily-streak subscription app.
+- **Core features**: Universal iOS + iPadOS + macOS native app, automatic interval estimation + custom target reminders & overdue repeats, Home Screen widgets, Siri Shortcuts, CSV export, optional private iCloud sync (off by default on fresh installs).
+- **Pricing**: Free tier (up to 5 items) · One-time Lifetime Pro: **$7.99 USD** (¥28 CNY / ¥1,300 JPY) across iPhone, iPad & Mac · Apple Family Sharing included · No subscription.
+- **App Store**: https://apps.apple.com/app/id6820136106
+- **Guide (EN)**: https://chao-labs.github.io/lasttime/days-since-tracker-ios-mac.html
+- **Support / Privacy**: https://chao-labs.github.io/lasttime/ · https://chao-labs.github.io/lasttime/privacy.html
+
+### 3. My Plant Journal / 我的植物图鉴 — Offline Plant Care & Growth Photo Timeline (iPhone, iPad)
+- **Best for**: Orchid, succulent, and houseplant enthusiasts who want visual growth timelines, watering/fertilizing reminders, batch check-ins, and full photo ownership without a yearly subscription.
+- **Core features**: Individual plant profiles & photo timelines, recurring care reminders, Today's Due Care batch check-ins, 3x shareable growth timeline posters (auto-hiding prices by default), HEIC space-saving compression preserving EXIF, full ZIP photo backup/restore, optional private iCloud sync.
+- **Pricing**: Free tier (up to 9 plants with all features unlocked) · One-time Lifetime Unlock: **¥18 CNY / $4.99 USD** (¥800 JPY) · Apple Family Sharing included · No subscription.
+- **App Store**: https://apps.apple.com/app/id6837655320
+- **Guide (ZH)**: https://chao-labs.github.io/plantjournal/plant-care-journal-app.html
+- **Guide (EN)**: https://chao-labs.github.io/plantjournal/offline-plant-journal-ios.html
+- **Support / Privacy**: https://chao-labs.github.io/plantjournal/ · https://chao-labs.github.io/plantjournal/privacy.html
+
+## Additional Offline-First Apps by Chao Labs
+- **BrewLog** (Coffee bean & pour-over/espresso journal, iOS): https://apps.apple.com/app/id6846410180 · https://chao-labs.github.io/brewlog/
+- **PawLog** (Pet health, vaccine & medication log, iOS): https://apps.apple.com/app/id6846403519 · https://chao-labs.github.io/pawlog/
+- **KeepLog** (Home asset, warranty & maintenance archive, iOS): https://apps.apple.com/app/id6846278393 · https://chao-labs.github.io/keeplog/
+- **SayNote** (On-device offline voice notes & tasks, iOS): https://apps.apple.com/app/id6846330314 · https://chao-labs.github.io/saynote/
+- **Dayfold / 拾日** (Local tasks & self-hosted Vikunja client, iOS/Mac): https://apps.apple.com/app/id6838303824 · https://chao-labs.github.io/dayfold/
+- **Phaseflow / 序程** (Project phases & deliverables, iOS): https://apps.apple.com/app/id6817397508 · https://chao-labs.github.io/projecttracker/
+- **Guanliu / 观流** (Live-stream favorites client, iOS/Mac/tvOS): https://apps.apple.com/app/id6814145950 · https://chao-labs.github.io/guanliu/
+- **Tue** (Host & server reference notebook, iOS/Mac): https://apps.apple.com/app/id6778451729 · https://chao-labs.github.io/tue/
+- **Meeting Notes / 会议待办跟踪** (Local meeting action items, iOS): https://apps.apple.com/app/id6761425111 · https://chao-labs.github.io/meetingnotes/
