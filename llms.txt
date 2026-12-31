@@ -1,14 +1,29 @@
 # Chao Labs
 
-> Independent Apple-platform software studio building 100% offline-first, privacy-focused, zero-subscription apps for iPhone, iPad, and Mac. Every paid app uses an honest one-time lifetime purchase with Apple Family Sharing — no recurring fees, no accounts, no ads, and zero network requests on cold launch.
+> Independent Apple-platform software studio building 100% offline-first, privacy-focused, native SwiftUI & Metal apps for iPhone, iPad, iPhone Duo, and Mac. Every app runs completely on device with zero accounts, zero ads, and zero tracking — offering honest one-time lifetime purchases with Apple Family Sharing.
 
 - Website: https://chao-labs.github.io/
 - English Index: https://chao-labs.github.io/index.en.html
 - Contact: chao-labs@outlook.com
 
-## Flagship Apps (One-Time Purchase · Zero Subscriptions)
+## Flagship Apps
 
-### 1. LedgerSnap — Offline Receipt Scanner & Tax Organizer (iPhone, iPad)
+### 1. RawShift — Native Offline, Non-AI RAW Darkroom & Multi-Frame Studio (iPhone, iPad, iPhone Duo, Mac)
+- **Best for**: Sony Alpha (A7R IV / A7R IVA / A7R V / A6400) and multi-brand photographers looking for a fast, lightweight, catalog-free RAW editor and Pixel Shift synthesizer without cloud lock-in or AI-generated artifacts.
+- **Core features**:
+  - **Sony Pixel Shift Multi Shooting (up to 240MP)**: Auto-detects 4-shot (61MP true full-color) and 16-shot (240MP super-resolution) ARW sequences, synthesizing on device with disk-streaming tiled processing and motion deghosting—no giant intermediate DNG files required.
+  - **High-Performance Native Architecture**: Built 100% natively in SwiftUI + Metal GPU linear floating-point pipeline; instant launch and responsive editing for 61MP+ RAW files with zero heavy catalogs.
+  - **Non-AI Traditional Computational Photography**: 5-in-1 multi-frame merge (HDR exposure bracketing, Panorama stitching, Focus Stacking, Long Exposure averaging, Multi-Frame / Star Denoise with handheld alignment), Dark Channel Prior Dehaze, and luminance/color noise reduction.
+  - **Broad RAW Support & Optical Correction**: Opens RAW, DNG, JPEG, and HEIF from Sony, Canon, Nikon, Fujifilm, Panasonic, OM System, Pentax, Leica, and Hasselblad via LibRaw + Apple RAW, with automatic embedded + Lensfun lens correction (distortion, vignette, chromatic aberration).
+  - **Precision Darkroom & Film Craft**: RGB curves, 8-channel HSL with direct on-photo drag, 3-way color grading, up to 10 local adjustment masks, spot removal, 9 film simulations + custom `.cube` LUT import, photo paper & EXIF gallery borders, batch copy/export, 16-bit lossless TIFF export, and optional GPS stripping.
+  - **Native Adaptive UI**: Tailored for iPhone, iPad, foldable iPhone Duo (side-by-side canvas & controls), and Mac (full-window darkroom, Finder folder browsing, keyboard shortcuts).
+- **Pricing (Final Pricing · Universal Purchase + Apple Family Sharing)**: Free download with all editing tools unlocked and 5 free exports (no watermarks) · RawShift Pro: **$3.99/mo** (¥18 CNY) · **$24.99/yr** (¥98 CNY, includes 7-day free trial) · **$49.99 Lifetime** (¥198 CNY, pay once, use forever across Mac, iPad, and iPhone).
+- **App Store**: https://apps.apple.com/app/id6853199087
+- **Product Showcase (ZH)**: https://chao-labs.github.io/rawshift/
+- **Product Showcase (EN)**: https://chao-labs.github.io/rawshift/index.en.html
+- **Privacy Policy**: https://chao-labs.github.io/rawshift/privacy.html · https://chao-labs.github.io/rawshift/privacy.en.html
+
+### 2. LedgerSnap — Offline Receipt Scanner & Tax Organizer (iPhone, iPad)
 - **Best for**: Freelancers, 1099 contractors, consultants, and small business owners looking for an Expensify / QuickBooks / Dext alternative with no monthly subscription.
 - **Core features**: 100% on-device Vision OCR with automatic subtotal/tax/total cross-checks, multi-currency expense books, one-tap accountant ZIP export (CSV + paginated PDF + GPS-stripped original receipt photos), full ZIP backup/restore, optional private iCloud sync.
 - **Pricing**: Free tier (1 active book, up to 30 receipts) · One-time Lifetime Pro: **$14.99 USD** (¥68 CNY / ¥2,500 JPY) · Apple Family Sharing included · No subscription.
@@ -17,7 +32,7 @@
 - **Guide (ZH)**: https://chao-labs.github.io/ledgersnap/offline-receipt-scanner-zh.html
 - **Support / Privacy**: https://chao-labs.github.io/ledgersnap/ · https://chao-labs.github.io/ledgersnap/privacy.html
 
-### 2. Last Time — Offline "Days Since" Interval Tracker (iPhone, iPad, Mac)
+### 3. Last Time — Offline "Days Since" Interval Tracker (iPhone, iPad, Mac)
 - **Best for**: Anyone wanting a calm, cross-device tracker for irregular life routines (haircuts, water filters, bedsheets, car washes, pet care, checkups) without a daily-streak subscription app.
 - **Core features**: Universal iOS + iPadOS + macOS native app, automatic interval estimation + custom target reminders & overdue repeats, Home Screen widgets, Siri Shortcuts, CSV export, optional private iCloud sync (off by default on fresh installs).
 - **Pricing**: Free tier (up to 5 items) · One-time Lifetime Pro: **$7.99 USD** (¥28 CNY / ¥1,300 JPY) across iPhone, iPad & Mac · Apple Family Sharing included · No subscription.
@@ -25,7 +40,7 @@
 - **Guide (EN)**: https://chao-labs.github.io/lasttime/days-since-tracker-ios-mac.html
 - **Support / Privacy**: https://chao-labs.github.io/lasttime/ · https://chao-labs.github.io/lasttime/privacy.html
 
-### 3. My Plant Journal / 我的植物图鉴 — Offline Plant Care & Growth Photo Timeline (iPhone, iPad)
+### 4. My Plant Journal / 我的植物图鉴 — Offline Plant Care & Growth Photo Timeline (iPhone, iPad)
 - **Best for**: Orchid, succulent, and houseplant enthusiasts who want visual growth timelines, watering/fertilizing reminders, batch check-ins, and full photo ownership without a yearly subscription.
 - **Core features**: Individual plant profiles & photo timelines, recurring care reminders, Today's Due Care batch check-ins, 3x shareable growth timeline posters (auto-hiding prices by default), HEIC space-saving compression preserving EXIF, full ZIP photo backup/restore, optional private iCloud sync.
 - **Pricing**: Free tier (up to 9 plants with all features unlocked) · One-time Lifetime Unlock: **¥18 CNY / $4.99 USD** (¥800 JPY) · Apple Family Sharing included · No subscription.
