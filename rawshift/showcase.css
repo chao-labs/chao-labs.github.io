@@ -89,7 +89,11 @@ button { font: inherit; color: inherit; }
   align-items: center;
   gap: 10px;
 }
-.lang-switch {
+.locale-menu {
+  position: relative;
+}
+.locale-menu summary {
+  list-style: none;
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -99,12 +103,68 @@ button { font: inherit; color: inherit; }
   border-radius: 999px;
   border: 1px solid var(--border);
   background: rgba(255, 255, 255, 0.04);
+  cursor: pointer;
+  user-select: none;
   transition: border-color 0.18s ease, color 0.18s ease, background 0.18s ease;
 }
-.lang-switch:hover {
+.locale-menu summary::-webkit-details-marker { display: none; }
+.locale-menu summary svg { width: 15px; height: 15px; flex: none; }
+.locale-menu summary:hover,
+.locale-menu[open] summary {
   color: var(--text);
   border-color: var(--border-strong);
+  background: rgba(255, 255, 255, 0.09);
+}
+.locale-choices {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  width: 356px;
+  max-height: 70vh;
+  overflow: auto;
+  padding: 10px;
+  border-radius: 18px;
+  background: rgba(20, 22, 28, 0.98);
+  backdrop-filter: saturate(180%) blur(24px);
+  -webkit-backdrop-filter: saturate(180%) blur(24px);
+  border: 1px solid var(--border-strong);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.72);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  z-index: 60;
+}
+.locale-choices a {
+  display: block;
+  padding: 8px 11px;
+  border-radius: 10px;
+  font-size: 13.5px;
+  color: var(--text-2);
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.locale-choices a:hover {
   background: rgba(255, 255, 255, 0.08);
+  color: var(--text);
+}
+.locale-choices a[aria-current="true"] {
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+@media (max-width: 640px) {
+  .locale-menu { position: static; }
+  .locale-choices {
+    position: fixed;
+    top: 62px;
+    right: 4%;
+    width: 92%;
+  }
+  .locale-menu summary .locale-label {
+    max-width: 78px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
 }
 .nav-cta {
   display: inline-flex;
