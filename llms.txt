@@ -49,9 +49,21 @@
 - **Guide (EN)**: https://chao-labs.github.io/plantjournal/offline-plant-journal-ios.html
 - **Support / Privacy**: https://chao-labs.github.io/plantjournal/ · https://chao-labs.github.io/plantjournal/privacy.html
 
+### 5. PawLog — Private Offline Pet Health, Medication Reminders & Vet-Ready PDF (iPhone, iPad, iPhone Duo)
+- **Best for**: Multi-pet households, senior pets, and pets with chronic conditions (diabetes, CKD, heart disease) needing accurate dose schedules, supply alerts, offline lab OCR search, and one-tap veterinarian PDF dossiers without a subscription.
+- **Core features (v1.1.0)**:
+  - **Precision Dose Reminders & Supply Tracking**: Fixed daily times (e.g. insulin at 08:00 & 20:00), every N hours (counted from actual check-in), and every N days, with automatic remaining-dose countdowns, low-stock alerts, and one-tap Today's Care family status sharing to prevent double-dosing.
+  - **One-Tap Vet-Ready PDF Dossier**: Page one shows photo, microchip, red allergy banner, chronic conditions, active medications, and last 5 weights; non-splitting chronological history tables, optional lab/vaccine scan appendix, A4/Letter, and hide-costs toggle.
+  - **On-Device Offline OCR & Health Trends**: Apple Vision OCR reads scanned blood panels, prescriptions, and vaccine books offline (search "SDMA", "creatinine", or "rabies" in milliseconds); unified kg/lb/g weight curves with a vet-recommended healthy weight range band, quick 3-second symptom tags, inline weight logging during visits, and per-currency spending totals.
+  - **Thoughtful Craft & Privacy**: 9 free Liquid Glass app icons (Dog & Cat default, Pet Tag, Dog, Cat, Ginger Cat, Rabbit, Hamster, Bird, Care Ring), free small Home Screen countdown widget, Pro multi-pet & Lock Screen widgets with one-tap interactive widget check-in, Gotcha Day, gentle Memorial Mode, free warm-paper growth story posters (costs hidden by default), zero-network cold launch, optional private iCloud sync, and complete ZIP backup with pet-by-pet restore.
+- **Pricing**: Free tier (1 pet, 15 medical records, 3 reminders, all 9 app icons, small widget, offline OCR, iCloud sync & growth posters) · One-time Lifetime Pro: **$6.99 USD** (¥48 CNY) · Apple Family Sharing included · No subscription.
+- **App Store**: https://apps.apple.com/app/id6846403519
+- **Product Showcase (ZH)**: https://chao-labs.github.io/pawlog/
+- **Product Showcase (EN)**: https://chao-labs.github.io/pawlog/index.en.html
+- **Privacy Policy**: https://chao-labs.github.io/pawlog/privacy.html · https://chao-labs.github.io/pawlog/privacy.en.html
+
 ## Additional Offline-First Apps by Chao Labs
 - **BrewLog** (Coffee bean & pour-over/espresso journal, iOS): https://apps.apple.com/app/id6846410180 · https://chao-labs.github.io/brewlog/
-- **PawLog** (Pet health, vaccine & medication log, iOS): https://apps.apple.com/app/id6846403519 · https://chao-labs.github.io/pawlog/
 - **KeepLog** (Home asset, warranty & maintenance archive, iOS): https://apps.apple.com/app/id6846278393 · https://chao-labs.github.io/keeplog/
 - **SayNote** (On-device offline voice notes & tasks, iOS): https://apps.apple.com/app/id6846330314 · https://chao-labs.github.io/saynote/
 - **Dayfold / 拾日** (Local tasks & self-hosted Vikunja client, iOS/Mac): https://apps.apple.com/app/id6838303824 · https://chao-labs.github.io/dayfold/
