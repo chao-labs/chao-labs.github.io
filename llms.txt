@@ -26,7 +26,7 @@
 ### 2. LedgerSnap — Offline Receipt Scanner & Tax Organizer (iPhone, iPad)
 - **Best for**: Freelancers, 1099 contractors, consultants, and small business owners looking for an Expensify / QuickBooks / Dext alternative with no monthly subscription.
 - **Core features**: 100% on-device Vision OCR with automatic subtotal/tax/total cross-checks, multi-currency expense books, one-tap accountant ZIP export (CSV + paginated PDF + GPS-stripped original receipt photos), full ZIP backup/restore, optional private iCloud sync.
-- **Pricing**: Free tier (1 active book, up to 30 receipts) · One-time Lifetime Pro: **$14.99 USD** (¥68 CNY / ¥2,500 JPY) · Apple Family Sharing included · No subscription.
+- **Pricing**: Free tier (1 active book, up to 15 receipts) · One-time Lifetime Pro: **$14.99 USD** (¥68 CNY / ¥2,500 JPY) · Apple Family Sharing included · No subscription.
 - **App Store**: https://apps.apple.com/app/id6846346640
 - **Guide (EN)**: https://chao-labs.github.io/ledgersnap/no-subscription-receipt-scanner.html
 - **Guide (ZH)**: https://chao-labs.github.io/ledgersnap/offline-receipt-scanner-zh.html
